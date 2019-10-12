@@ -1,1 +1,1 @@
-(https://github.com/laoyang360/deep_elasticsearch/wiki/《死磕Elasticsearch方法论》——铭毅天下出品)《死磕Elasticsearch方法论》——铭毅天下出品
+[《死磕Elasticsearch方法论》——铭毅天下出品](https://github.com/laoyang360/deep_elasticsearch/wiki/《死磕Elasticsearch方法论》——铭毅天下出品)
